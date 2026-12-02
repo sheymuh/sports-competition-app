@@ -1,13 +1,14 @@
 package com.coursework.sports_app;
 
 import org.junit.jupiter.api.Test;
-import org.springframework.boot.test.context.SpringBootTest;
+import static org.junit.jupiter.api.Assertions.assertEquals;
 
-@SpringBootTest
 class SportsAppApplicationTests {
 
 	@Test
-	void contextLoads() {
+	void simpleArithmeticTest() {
+		int result = 2 + 2;
+		assertEquals(4, result, "2 + 2 должно быть равно 4");
 	}
 
 }

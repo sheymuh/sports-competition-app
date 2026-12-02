@@ -29,5 +29,14 @@
     "prettier": "^3.10.1",
     "typescript-eslint": "^8.74.0",
     "vite": "^8.3.5"
+  },
+  "lint-staged": {
+    "frontend/**/*.{js,jsx,css}": [
+      "npx prettier --write",
+      "npx eslint --fix"
+    ],
+    "backend/**/*.java": [
+      "sh -c 'mvn -f backend/sports-app/pom.xml checkstyle:check'"
+    ]
   }
 }

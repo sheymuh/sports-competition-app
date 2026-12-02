@@ -21,6 +21,16 @@
   "devDependencies": {
     "@commitlint/cli": "^21.2.4",
     "@commitlint/config-conventional": "^21.2.4",
-    "husky": "^9.1.7"
+    "husky": "^9.1.7",
+    "lint-staged": "^16.4.0"
+  },
+  "lint-staged": {
+    "frontend/**/*.{js,jsx,css}": [
+      "npx prettier --write",
+      "npx eslint --fix"
+    ],
+    "backend/**/*.java": [
+      "sh -c 'mvn -f backend/sports-app/pom.xml checkstyle:check'"
+    ]
   }
 }

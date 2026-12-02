@@ -4,6 +4,7 @@
 *.jar
 *.war
 *.log
+/backend/sports-app/src/test/resources/application-test.properties
 
 # Node / React / Vite
 node_modules/
